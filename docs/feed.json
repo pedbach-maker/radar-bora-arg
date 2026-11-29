@@ -30614,14 +30614,14 @@
     }
   ],
   "lastSyncedAt": "2026-11-27T19:42:44.767Z",
-  "lastAttemptAt": "2026-11-28T18:34:19.238Z",
+  "lastAttemptAt": "2026-11-29T18:55:56.205Z",
   "syncStatus": "partial",
   "source": "https://www.boletinoficial.gov.ar/seccion/primera/",
-  "editionFrom": "2026-11-22",
-  "editionTo": "2026-11-28",
+  "editionFrom": "2026-11-23",
+  "editionTo": "2026-11-29",
   "itemCount": 1435,
   "newItemCount": 231,
   "failedDates": [
-    "2026-11-23"
+    "2026-11-29"
   ]
 }
